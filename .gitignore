@@ -1,0 +1,21 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Keep the workflow reproducible, but avoid committing large/copyrighted PDFs.
+papers/pdfs/*
+!papers/pdfs/.gitkeep
+
+# Local scratch outputs
+*.tmp
+*.bak
+
