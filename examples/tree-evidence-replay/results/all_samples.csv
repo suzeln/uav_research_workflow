@@ -1,0 +1,13 @@
+case,cutoff_s,reference_mm,expected_snapshot,baseline_snapshot,revised_snapshot,baseline_matches,revised_matches,expected_correct,baseline_correct,revised_correct
+ordered_update,10,A:300,A:302,A:302,A:302,1,1,1,1,1
+late_stale_release,10,A:300,-,A:304,-,0,1,0,1,0
+late_stale_withdrawal,10,A:300,A:298,-,A:298,0,1,1,0,1
+late_result_after_cutoff,10,A:300,-,-,-,1,1,0,0,0
+newer_wrong_diameter,10,A:300,A:340,A:340,A:340,1,1,0,0,0
+duplicate_delivery,10,A:300,A:304,A:304,A:304,1,1,1,1,1
+stale_replace,10,A:300,A:305,A:341,A:305,0,1,1,0,1
+withdraw_ordered,10,A:300,-,-,-,1,1,0,0,0
+two_tree_reorder,10,A:300;B:420,A:299;B:420,A:324;B:420,A:299;B:420,0,1,2,1,2
+cutoff_inclusive,10,A:300,A:310,A:310,A:310,1,1,1,1,1
+empty_stream,10,A:300,-,-,-,1,1,0,0,0
+stale_release_same_time,10,A:300,-,A:299,-,0,1,0,1,0
