@@ -16,6 +16,7 @@ These are research interests, not claims of completed algorithms or validated fl
 | Project | What to inspect | Evidence boundary |
 |---|---|---|
 | [TreeTwin](https://github.com/suzeln/treesurvey) · [Live demo](https://suzeln.github.io/treesurvey/) | Browser-based individual-tree records, point-cloud/QSM/3DGS visualization, and documented data preparation | Public survey derivatives; unverified species and health fields and future UAV modules are explicitly marked |
+| [Cutoff-aware Tree Inventory Replay](examples/tree-evidence-replay/) | Publication-time vs revision-aware replay; one command, seven tests, 12 paired scenarios and complete CSV results | Original synthetic software demonstration; no physical perception, flight or field accuracy claim |
 | [UAV Research Workflow](https://github.com/suzeln/uav_research_workflow) | Paper index, reading notes, experiment-plan templates, and local Python tools | Research organization and reproducibility tools, not an autonomous flight system |
 
 ## Reproducibility checklist for future portfolio demonstrations
