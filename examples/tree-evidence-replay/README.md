@@ -6,9 +6,13 @@ A standalone synthetic example of evidence delivery in civilian tree inventory. 
 
 Linux/macOS/WSL, Python 3.9+ (standard library only); tested on Python 3.12.16.
 
+From a clean checkout of this portfolio branch:
+
 ```sh
-sh reproduce.sh
+git clone --branch portfolio-refresh-2026-12 --single-branch https://github.com/suzeln/uav_research_workflow.git && cd uav_research_workflow/examples/tree-evidence-replay && sh reproduce.sh
 ```
+
+If you already have the standalone example or ZIP, enter its directory and run `sh reproduce.sh`.
 
 The command runs seven tests and regenerates both CSVs. No external services, hardware or hidden data.
 
@@ -24,6 +28,10 @@ Both policies receive identical event streams (including explicit withdrawals an
 | Correct released measurements summed over scenarios | 6 | 7 |
 
 The latter count is *not* a substitute for correctness: stale release can mistakenly raise it. The expected count across scenarios is 7. See `late_stale_release` for the failure timeline.
+
+### Additional baseline cross-check
+
+A separate replay audit of all 22 committed event rows found that a highest-acquisition-time baseline (with publication cutoff, explicit withdrawals, and ties broken by publication time then input order) also matches 12/12 expected snapshots. Acquisition ordering and revision ordering coincide in these fixtures. The existing comparison demonstrates the danger of latest-delivery ordering, **not superiority over acquisition-time ordering**. This additional comparator has not yet been incorporated into `reproduce.sh` or the video.
 
 ## Known limitations
 
