@@ -1,8 +1,36 @@
-# UAV Research Workflow
+# UAV Robotics — Research Workflow & Portfolio
 
-Local research workflow for collecting papers, reading them systematically, and turning them into PhD research ideas, experiment plans, literature review text, method drafts, and group meeting material.
+Research tools for **reliable autonomous aerial robotics**, with an emphasis on how sensing, estimation and planning interact in complex environments. This repository documents a repeatable path from reading a paper to designing a falsifiable experiment and presenting the evidence.
 
-This project is designed for a first-year PhD student working on UAV robotics, especially UAV-based 3D reconstruction, forest navigation, obstacle avoidance and control, LiDAR or vision-based reconstruction, construction-site inspection, point cloud to CAD/DXF comparison, SLAM, active reconstruction, and viewpoint planning.
+## Research interests
+
+- **Active perception and decision-making:** choosing informative observations under incomplete sensing and limited resources.
+- **Motion planning and trajectory optimization:** connecting geometric feasibility, robot dynamics and measurable task outcomes.
+- **LiDAR-based perception and 3D reconstruction:** converting observations into structured, inspectable environmental records.
+- **Robot learning:** exploring when learned components add value beyond strong geometric and optimization-based baselines.
+
+These are research interests, not claims of completed algorithms or validated flight performance.
+
+## Selected public work
+
+| Project | What to inspect | Evidence boundary |
+|---|---|---|
+| [TreeTwin](https://github.com/suzeln/treesurvey) · [Live demo](https://suzeln.github.io/treesurvey/) | Browser-based individual-tree records, point-cloud/QSM/3DGS visualization, and documented data preparation | Public survey derivatives; unverified species and health fields and future UAV modules are explicitly marked |
+| [UAV Research Workflow](https://github.com/suzeln/uav_research_workflow) | Paper index, reading notes, experiment-plan templates, and local Python tools | Research organization and reproducibility tools, not an autonomous flight system |
+
+## Reproducibility checklist for future portfolio demonstrations
+
+Every standalone demonstration should include:
+
+1. A single command to reproduce the result and an explicit environment.
+2. A credible baseline and the proposed method run from identical initial conditions.
+3. A result table covering every declared case, including failures.
+4. A concise failure timeline, matched comparison, and an honest limitation.
+5. Clear provenance: only material permitted for public release; synthetic fixtures clearly labeled as such.
+
+For a new project, first publish only a reviewed reproducible example. Do not treat a rendered visualization, a correct estimate at an earlier time, or a synthetic experiment as proof of real-world deployment.
+
+## Research workflow
 
 The workflow uses local files only:
 
@@ -56,7 +84,8 @@ uav_research_workflow/
 1. Open VS Code in the parent folder:
 
 ```powershell
-cd C:\Users\drasue\Desktop\research\uav_research_workflow
+git clone https://github.com/suzeln/uav_research_workflow.git
+cd uav_research_workflow
 code .
 ```
 
@@ -103,7 +132,8 @@ python .\scripts\export_weekly_summary.py
 On WSL2 or Ubuntu, use the same commands with forward slashes:
 
 ```bash
-cd /mnt/c/Users/drasue/Desktop/research/uav_research_workflow
+git clone https://github.com/suzeln/uav_research_workflow.git
+cd uav_research_workflow
 python3 scripts/add_paper.py --title "Paper Title" --authors "Author A; Author B" --year 2026 --venue "ICRA" --topic "UAV reconstruction"
 python3 scripts/search_papers.py --keyword forest
 python3 scripts/export_weekly_summary.py
@@ -218,6 +248,6 @@ See:
 - Keep one note per paper.
 - Do not wait until a note is perfect. Write a rough version first, then ask Codex to refine it.
 - Put every potential research idea into `ideas/idea_bank.md`, even if it is weak at first.
-- Convert at least one paper per week into a small experiment plan.
+- Prioritize at most one paper per week that materially changes an experiment design; archive the rest.
 - Review `ideas/research_questions.md` before meeting Prof. Cheng.
 
